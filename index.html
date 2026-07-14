@@ -3,108 +3,882 @@
 
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <section class="hero">
-    <div class="hero-content">
+    <meta
+        name="description"
+        content="3D-LayerForge provides precision 3D printing, prototyping, personalised products and small-batch manufacturing."
+    >
 
-        <p class="hero-label">
-            Premium 3D Printing Studio
-        </p>
+    <title>3D-LayerForge | Precision 3D Manufacturing</title>
 
-        <h2>
-            Turning Ideas Into Reality
-        </h2>
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
 
-        <p>
-            From custom creations to high-quality functional prints,
-            3D-LayerForge brings your imagination to life using precision
-            3D printing technology.
-        </p>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-        <div class="hero-buttons">
-            <a href="#" class="primary-button">
-                Explore Products
-            </a>
-            <a href="#" class="secondary-button">
-                Start a Custom Order
-            </a>
-        </div>
-    </div>
-</section>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
 
+    <!-- Main stylesheet -->
     <link rel="stylesheet" href="CSS/styles.css">
 </head>
 
 <body>
 
-    <header>
-        <nav>
-            <h1>3D LayerForge</h1>
+    <!-- ================= NAVIGATION ================= -->
 
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="home-decor.html">Home Décor</a></li>
-                <li><a href="toys-figures.html">Toys & Figures</a></li>
-                <li><a href="practical-items.html">Practical Items</a></li>
-                <li><a href="business-products.html">Business</a></li>
-                <li><a href="custom-orders.html">Custom Orders</a></li>
-                <li><a href="contact.html">Contact</a></li>
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="brand">
+                <span class="brand-mark">3D</span>
+
+                <span class="brand-name">
+                    LayerForge
+                </span>
+            </a>
+
+            <button
+                class="menu-button"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html" class="active">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#capabilities">
+                        Capabilities
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#process">
+                        Process
+                    </a>
+                </li>
+
+                <li>
+                    <a href="business-products.html">
+                        Business
+                    </a>
+                </li>
+
+                <li>
+                    <a href="custom-orders.html">
+                        Custom Orders
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
             </ul>
+
+            <a href="custom-orders.html" class="nav-button">
+                Start a Project
+            </a>
+
         </nav>
+
     </header>
 
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <p class="hero-label">Creative 3D printing</p>
 
-                <h2>Ideas forged layer by layer.</h2>
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section class="hero">
+
+            <div class="hero-background"></div>
+
+            <div class="hero-glow hero-glow-one"></div>
+            <div class="hero-glow hero-glow-two"></div>
+
+            <div class="hero-grid">
+
+                <div class="hero-content">
+
+                    <p class="eyebrow">
+                        Precision 3D Manufacturing
+                    </p>
+
+                    <h1>
+                        Ideas engineered.
+                        <span>Layer by layer.</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        From functional prototypes and replacement components
+                        to premium décor and personalised products,
+                        3D-LayerForge transforms digital concepts into
+                        high-quality physical objects.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="custom-orders.html" class="button button-primary">
+                            Start a Project
+                        </a>
+
+                        <a href="#capabilities" class="button button-secondary">
+                            Explore Capabilities
+                        </a>
+
+                    </div>
+
+                    <div class="hero-features">
+
+                        <div class="hero-feature">
+                            <strong>Custom</strong>
+                            <span>Design and print support</span>
+                        </div>
+
+                        <div class="hero-feature">
+                            <strong>Precise</strong>
+                            <span>Layer-controlled production</span>
+                        </div>
+
+                        <div class="hero-feature">
+                            <strong>Flexible</strong>
+                            <span>One-off and small batches</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="printer-frame">
+
+                        <div class="printer-top">
+
+                            <span class="status-light"></span>
+
+                            <p>LayerForge Production System</p>
+
+                            <span class="printer-status">
+                                Printing
+                            </span>
+
+                        </div>
+
+                        <div class="printer-window">
+
+                            <div class="printer-head">
+
+                                <div class="printer-nozzle"></div>
+
+                            </div>
+
+                            <div class="print-object">
+
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                                <span></span>
+
+                            </div>
+
+                            <div class="printer-bed"></div>
+
+                        </div>
+
+                        <div class="printer-information">
+
+                            <div>
+                                <span>Material</span>
+                                <strong>PLA+</strong>
+                            </div>
+
+                            <div>
+                                <span>Layer</span>
+                                <strong>0.16 mm</strong>
+                            </div>
+
+                            <div>
+                                <span>Progress</span>
+                                <strong>68%</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#capabilities" class="scroll-indicator">
+                <span></span>
+                Scroll to explore
+            </a>
+
+        </section>
+
+
+        <!-- ================= CAPABILITIES ================= -->
+
+        <section class="capabilities section" id="capabilities">
+
+            <div class="section-introduction">
+
+                <div>
+
+                    <p class="eyebrow">
+                        Manufacturing Capabilities
+                    </p>
+
+                    <h2>
+                        Built for ideas of every scale.
+                    </h2>
+
+                </div>
 
                 <p>
-                    Explore unique 3D-printed products or request a custom design
-                    created specifically for you.
+                    Explore functional, decorative and commercial 3D printing
+                    services designed for individuals, creators and businesses.
                 </p>
 
-                <div class="hero-buttons">
-                    <a href="#" class="primary-button">View products</a>
-                    <a href="#" class="secondary-button">Request a custom print</a>
-                </div>
             </div>
+
+            <div class="capability-grid">
+
+                <a href="home-decor.html" class="capability-card">
+
+                    <span class="card-number">
+                        01
+                    </span>
+
+                    <div class="card-icon">
+                        ◇
+                    </div>
+
+                    <h3>
+                        Home Décor
+                    </h3>
+
+                    <p>
+                        Modern vases, lighting, planters, sculptures and
+                        architectural decorative pieces.
+                    </p>
+
+                    <span class="card-link">
+                        Explore category
+                        <span>→</span>
+                    </span>
+
+                </a>
+
+                <a href="toys-figures.html" class="capability-card">
+
+                    <span class="card-number">
+                        02
+                    </span>
+
+                    <div class="card-icon">
+                        ⬡
+                    </div>
+
+                    <h3>
+                        Models & Figures
+                    </h3>
+
+                    <p>
+                        Articulated animals, display models, educational
+                        designs and collectible figures.
+                    </p>
+
+                    <span class="card-link">
+                        Explore category
+                        <span>→</span>
+                    </span>
+
+                </a>
+
+                <a href="practical-items.html" class="capability-card">
+
+                    <span class="card-number">
+                        03
+                    </span>
+
+                    <div class="card-icon">
+                        ⌁
+                    </div>
+
+                    <h3>
+                        Functional Parts
+                    </h3>
+
+                    <p>
+                        Organisers, brackets, replacement parts, holders and
+                        practical everyday solutions.
+                    </p>
+
+                    <span class="card-link">
+                        Explore category
+                        <span>→</span>
+                    </span>
+
+                </a>
+
+                <a href="business-products.html" class="capability-card">
+
+                    <span class="card-number">
+                        04
+                    </span>
+
+                    <div class="card-icon">
+                        ▦
+                    </div>
+
+                    <h3>
+                        Business Products
+                    </h3>
+
+                    <p>
+                        Product prototypes, branded displays, signage,
+                        presentation models and small-batch production.
+                    </p>
+
+                    <span class="card-link">
+                        Explore category
+                        <span>→</span>
+                    </span>
+
+                </a>
+
+                <a href="gifts-personalised.html" class="capability-card">
+
+                    <span class="card-number">
+                        05
+                    </span>
+
+                    <div class="card-icon">
+                        ✦
+                    </div>
+
+                    <h3>
+                        Personalised Products
+                    </h3>
+
+                    <p>
+                        Custom names, gifts, keepsakes, event decorations and
+                        individually designed products.
+                    </p>
+
+                    <span class="card-link">
+                        Explore category
+                        <span>→</span>
+                    </span>
+
+                </a>
+
+                <a
+                    href="custom-orders.html"
+                    class="capability-card capability-card-featured"
+                >
+
+                    <span class="card-number">
+                        06
+                    </span>
+
+                    <div class="card-icon">
+                        +
+                    </div>
+
+                    <h3>
+                        Custom Manufacturing
+                    </h3>
+
+                    <p>
+                        Submit your idea, dimensions, reference image or digital
+                        model for a tailored quotation.
+                    </p>
+
+                    <span class="card-link">
+                        Start your project
+                        <span>→</span>
+                    </span>
+
+                </a>
+
+            </div>
+
         </section>
-        <section class="categories">
 
-    <div class="section-heading">
-        <p>Explore what we create</p>
-        <h2>3D Printing for Every Idea</h2>
-    </div>
 
-    <div class="category-grid">
+        <!-- ================= WHY CHOOSE US ================= -->
 
-        <a href="home-decor.html" class="category-card">
-            <h3>Home Décor</h3>
-            <p>Vases, lamps, ornaments, planters and decorative pieces.</p>
-        </a>
+        <section class="advantages section">
 
-        <a href="toys-figures.html" class="category-card">
-            <h3>Toys & Figures</h3>
-            <p>Articulated animals, dragons, figures and educational toys.</p>
-        </a>
+            <div class="advantages-layout">
 
-        <a href="practical-items.html" class="category-card">
-            <h3>Practical Items</h3>
-            <p>Organisers, holders, hooks, stands and useful household items.</p>
-        </a>
+                <div class="advantages-heading">
 
-        <a href="business-products.html" class="category-card">
-            <h3>Business Products</h3>
-            <p>Signs, logos, display stands, prototypes and branded products.</p>
-        </a>
+                    <p class="eyebrow">
+                        Why LayerForge
+                    </p>
 
-    </div>
+                    <h2>
+                        Manufacturing without unnecessary limitations.
+                    </h2>
 
-</section>
+                    <p>
+                        Each project is reviewed individually to select the
+                        appropriate material, layer settings and production
+                        method.
+                    </p>
+
+                    <a href="about.html" class="text-link">
+                        Learn about LayerForge
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="advantage-list">
+
+                    <article class="advantage">
+
+                        <span class="advantage-number">
+                            01
+                        </span>
+
+                        <div>
+                            <h3>Precision printing</h3>
+
+                            <p>
+                                Carefully selected layer heights and print
+                                settings for reliable, detailed results.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="advantage">
+
+                        <span class="advantage-number">
+                            02
+                        </span>
+
+                        <div>
+                            <h3>Custom design support</h3>
+
+                            <p>
+                                Assistance refining dimensions, features and
+                                practical requirements before production.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="advantage">
+
+                        <span class="advantage-number">
+                            03
+                        </span>
+
+                        <div>
+                            <h3>Flexible quantities</h3>
+
+                            <p>
+                                Suitable for individual products, prototypes
+                                and controlled small-batch manufacturing.
+                            </p>
+                        </div>
+
+                    </article>
+
+                    <article class="advantage">
+
+                        <span class="advantage-number">
+                            04
+                        </span>
+
+                        <div>
+                            <h3>Material options</h3>
+
+                            <p>
+                                Materials can be selected according to finish,
+                                strength, flexibility and intended use.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROCESS ================= -->
+
+        <section class="process section" id="process">
+
+            <div class="section-introduction">
+
+                <div>
+
+                    <p class="eyebrow">
+                        From Concept to Production
+                    </p>
+
+                    <h2>
+                        A clear four-stage process.
+                    </h2>
+
+                </div>
+
+                <p>
+                    Every custom project follows a structured process from
+                    initial enquiry to final production.
+                </p>
+
+            </div>
+
+            <div class="process-grid">
+
+                <article class="process-step">
+
+                    <span class="process-number">
+                        01
+                    </span>
+
+                    <h3>
+                        Submit your idea
+                    </h3>
+
+                    <p>
+                        Provide a description, measurements, reference images
+                        or an existing 3D model.
+                    </p>
+
+                </article>
+
+                <article class="process-step">
+
+                    <span class="process-number">
+                        02
+                    </span>
+
+                    <h3>
+                        Review and quote
+                    </h3>
+
+                    <p>
+                        The concept, dimensions, material and manufacturing
+                        requirements are reviewed.
+                    </p>
+
+                </article>
+
+                <article class="process-step">
+
+                    <span class="process-number">
+                        03
+                    </span>
+
+                    <h3>
+                        Prepare and print
+                    </h3>
+
+                    <p>
+                        The model is prepared, sliced and manufactured using
+                        suitable production settings.
+                    </p>
+
+                </article>
+
+                <article class="process-step">
+
+                    <span class="process-number">
+                        04
+                    </span>
+
+                    <h3>
+                        Finish and deliver
+                    </h3>
+
+                    <p>
+                        The final print is checked, finished where required and
+                        prepared for collection or delivery.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURED WORK ================= -->
+
+        <section class="featured-work section">
+
+            <div class="section-introduction">
+
+                <div>
+
+                    <p class="eyebrow">
+                        Featured Applications
+                    </p>
+
+                    <h2>
+                        More than decorative printing.
+                    </h2>
+
+                </div>
+
+                <p>
+                    3D manufacturing can support product development,
+                    organisation, branding and personalised production.
+                </p>
+
+            </div>
+
+            <div class="work-grid">
+
+                <a href="business-products.html" class="work-card work-card-large">
+
+                    <div class="work-visual prototype-visual">
+
+                        <div class="prototype-model"></div>
+
+                    </div>
+
+                    <div class="work-content">
+
+                        <p>Commercial</p>
+
+                        <h3>
+                            Product prototyping
+                        </h3>
+
+                        <span>
+                            Explore project solutions →
+                        </span>
+
+                    </div>
+
+                </a>
+
+                <a href="home-decor.html" class="work-card">
+
+                    <div class="work-visual vase-visual">
+
+                        <div class="vase-model"></div>
+
+                    </div>
+
+                    <div class="work-content">
+
+                        <p>Interior</p>
+
+                        <h3>
+                            Sculptural décor
+                        </h3>
+
+                        <span>
+                            View home products →
+                        </span>
+
+                    </div>
+
+                </a>
+
+                <a href="practical-items.html" class="work-card">
+
+                    <div class="work-visual organiser-visual">
+
+                        <div class="organiser-model">
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="work-content">
+
+                        <p>Functional</p>
+
+                        <h3>
+                            Practical solutions
+                        </h3>
+
+                        <span>
+                            View practical items →
+                        </span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CALL TO ACTION ================= -->
+
+        <section class="project-cta">
+
+            <div class="cta-glow"></div>
+
+            <div class="cta-content">
+
+                <p class="eyebrow">
+                    Start Your Project
+                </p>
+
+                <h2>
+                    Have an idea worth manufacturing?
+                </h2>
+
+                <p>
+                    Send your concept, measurements or model and begin a custom
+                    3D printing project with LayerForge.
+                </p>
+
+                <div class="cta-buttons">
+
+                    <a href="custom-orders.html" class="button button-primary">
+                        Request a Quote
+                    </a>
+
+                    <a href="contact.html" class="button button-secondary">
+                        Contact LayerForge
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="brand">
+                    <span class="brand-mark">3D</span>
+
+                    <span class="brand-name">
+                        LayerForge
+                    </span>
+                </a>
+
+                <p>
+                    Precision 3D printing for functional, decorative and
+                    commercial applications.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Capabilities</h3>
+
+                <a href="home-decor.html">
+                    Home Décor
+                </a>
+
+                <a href="toys-figures.html">
+                    Models & Figures
+                </a>
+
+                <a href="practical-items.html">
+                    Functional Parts
+                </a>
+
+                <a href="business-products.html">
+                    Business Products
+                </a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>LayerForge</h3>
+
+                <a href="about.html">
+                    About
+                </a>
+
+                <a href="custom-orders.html">
+                    Custom Orders
+                </a>
+
+                <a href="contact.html">
+                    Contact
+                </a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>Project enquiries</h3>
+
+                <p>
+                    Ready to discuss a custom print or manufacturing project?
+                </p>
+
+                <a href="contact.html" class="footer-contact">
+                    Send an enquiry →
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 3D-LayerForge. All rights reserved.
+            </p>
+
+            <p>
+                Precision. Design. Manufacturing.
+            </p>
+
+        </div>
+
+    </footer>
+
 
     <script src="JS/script.js"></script>
 
